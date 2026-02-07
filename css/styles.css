@@ -1,0 +1,182 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Khmer:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+.noto-sans-khmer{
+    font-family: "Noto Sans Khmer", serif;
+}
+#poppins-thin{
+    font-family: "Poppins", serif;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+header {
+    background-color: #f0b3b3;
+    padding: 20px;
+}
+
+a {
+    text-decoration: none;
+    color: rgb(63, 60, 60);
+    font-size: 18px;
+    padding: 10px;
+}
+a:hover{
+    color: white;
+    background-color: rgb(77, 71, 71);
+    border-radius: 5px;
+}
+
+/* table-1 */
+
+main table{
+    align-items: center;
+    margin: 0 auto;
+}
+
+.table-section{
+    margin-top: 30px;
+}
+
+.table-1 tr td{
+    width: 200px;
+    height: 200px;
+    background-position: center;
+    background-size: cover;
+    border-radius: 5px;
+}
+.table-1 tr td:hover{
+    cursor: pointer;
+
+}
+.table-1{
+    border-spacing: 10px;
+}
+
+.image-1{
+    background-image: url("../images/image-1.jpg");
+}
+.image-1:hover {
+    background: linear-gradient(to right, rgba(0,0,0,.7),rgba(0,0,0,.01)), url("../images/image-1.jpg") no-repeat center/cover;
+}
+.image-2{
+    background-image: url("../images/image-2.jpg");
+    transition: filter 0.7s ease-in-out;
+}
+.image-2:hover{
+    background-blend-mode: multiply;
+    filter: brightness(50%);
+}
+.image-3{
+    background-image: url("../images/image-3.jpg");
+    transition: filter 0.7s ease-in-out;
+}
+.image-3:hover{
+    background-blend-mode: multiply;
+    filter: brightness(50%);
+}
+.image-4{
+    background-image: url("../images/image-4.jpg"); 
+}
+.image-4:hover {
+    background: linear-gradient(to left, rgba(0,0,0,.7),rgba(0,0,0,.01)), url("../images/image-4.jpg") no-repeat center/cover;
+}
+.image-5{
+    background-image: url("../images/image-5.jpg");  
+}
+.image-5:hover {
+    background: linear-gradient(to right, rgba(0,0,0,.7),rgba(0,0,0,.01)), url("../images/image-5.jpg") no-repeat center/cover;
+}
+.image-6{
+    background-image: url("../images/image-6.jpg");
+    transition: filter 0.7s ease-in-out;
+}
+.image-6:hover{
+    background-blend-mode: multiply;
+    filter: brightness(50%);
+}
+.image-7{
+    background-image: url("../images/image-7.jpg");
+    transition: filter 0.7s ease-in-out;
+}
+.image-7:hover{
+    background-blend-mode: multiply;
+    filter: brightness(50%);
+}
+.image-8{
+    background-image: url("../images/image-8.jpg");
+}
+.image-8:hover {
+    background: linear-gradient(to right, rgba(0,0,0,.7),rgba(0,0,0,.01)), url("../images/image-8.jpg") no-repeat center/cover;
+}
+.image-9{
+    transition: filter 0.7s ease-in-out;
+    background-image: url("../images/image-9.jpg");
+}
+.image-9:hover{
+    background-blend-mode: multiply;
+    filter: brightness(50%);
+    transition: filter 0.7s ease-in-out;
+}
+
+/* table-2 */
+
+.episode-section{
+    width: 80%;
+    margin: 50px auto;
+    
+}
+
+.text-box{
+    padding: 7px 10px;
+    margin-bottom: 5px;
+    text-align: center;
+    width: 100px;
+    height: 30px;
+    color: white;
+    font-weight: bolder;
+    background-color: rgb(45, 45, 99);
+    border-radius: 8px;
+}
+.table-2{
+    margin-top: 20px;
+    width: 100%;
+}
+
+.table-2 tr th{
+    background-color: #f0b3b3;
+    border-radius: 10px;
+    width: 300px;
+    height: 30px;
+}
+
+.table-2 tr td{
+    width: 300px;
+    height: 30px;
+    text-align: center;
+    border-radius: 10px;
+    border-spacing: 3px;
+    border: solid 1px;
+}
+ .table-2 td:hover{
+    background-color: rgb(128, 28, 28);
+    color: white;
+ }
+ .table-2 #table-head td{
+    background-color: rgb(74, 74, 146);
+    color: white;
+ }
+ .table-2 #table-head:hover  td{
+    background-color: #f0b3b3;
+    color: black;
+    font-weight: bolder;
+    transition: 1s;
+ } 
+
+footer{
+    background-color: #f0b3b3;
+    padding: 20px;
+    text-align: center;
+}
